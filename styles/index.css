@@ -1,0 +1,261 @@
+@font-face {
+    font-family: "Roboto_Mono";
+    src: url("assets/fonts/Roboto_Mono.woff2") format("woff2"),
+         url("assets/fonts/Roboto_Mono.woff") format("woff");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+
+}
+
+:root{
+   
+   
+    --font-family-Roboto-Mono: 'Roboto_Mono', Arial;
+    --color-text-black: #000000d0;
+    --color-text-white: #acacac;
+    --font-size-text: 12px;
+     
+}
+
+
+html, body{
+    height: 100vh;
+    margin: 0;
+    font-family: var(--font-family-Roboto-Mono);
+}
+
+header{
+    height: 20%;
+}
+.containerHeader{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    background-color: #a09a9a;
+    
+    
+    
+}
+
+#dataTitleCard{
+   color: var(--color-text-black);
+margin: 10px;
+    border-radius: 15px; 
+    font-size: var(--font-size-text);
+    border-color: #ffffff56;
+    background-color:var(--color-text-white);
+   border: 2px solid #4d4d4d;
+   font-family: var(--font-family-Roboto-Mono);
+}
+#dataTitleCard:focus{
+     outline: none;
+     background-color: #4d4d4d;
+     border: 2px solid #ffffff;
+
+}
+
+#dataTextCard{
+color: var(--color-text-black);
+margin: 10px;
+    border-radius: 15px; 
+    font-size: var(--font-size-text);
+    border-color: #ffffff56;
+    background-color:var(--color-text-white);
+   border: 2px solid #4d4d4d;
+   font-family: var(--font-family-Roboto-Mono);
+}
+#dataTextCard:focus{
+     outline: none;
+     background-color: #4d4d4d;
+     border: 2px solid #ffffff;
+
+}
+#dataPictureCard{
+    outline: none;
+color: var(--color-text-black);
+margin: 10px;
+    width: 100px;
+    height: 20px;
+    border-radius: 10px; 
+    font-size: var(--font-size-text);
+    
+   border: 2px solid #4d4d4d;
+ 
+}
+#dataPictureCard:hover{
+    outline: none;
+     background-color: var(--color-text-white);
+    border: 2px solid #ffffff;
+    color: #838383;
+   
+}
+#dadataPictureCard:active{
+    outline: none;
+     background-color: #4d4d4d;
+     
+}
+.addButton{
+color: var(--color-text-black);
+margin: 10px;
+    width: 70px;
+    height: 30px;
+    border-radius: 15px; 
+    font-size: var(--font-size-text);
+    border-color: #ffffff56;
+    background-color:var(--color-text-white);
+   border: 2px solid #4d4d4d;
+   font-family: var(--font-family-Roboto-Mono);
+}
+.addButton:hover{
+    background-color: var(--color-text-white);
+    border: 2px solid #ffffff;
+    color:#838383;
+}
+.addButton:active{
+    background-color: #4d4d4d;
+}
+
+.deleteAllCards{
+    color: var(--color-text-black);
+    margin: 10px;
+    width: 70px;
+    height: 50px;
+    border-radius: 15px; 
+    font-size: var(--font-size-text);
+    border-color: #ffffff56;
+    background-color:var(--color-text-white);
+   border: 2px solid #4d4d4d;
+   transform: translate(0px, 10px);
+   font-family: var(--font-family-Roboto-Mono);
+}
+.deleteAllCards:hover{
+    background-color: var(--color-text-white);
+    border: 2px solid #ffffff;
+    color:#838383;
+}
+.deleteAllCards:active{
+    background-color: #4d4d4d;
+}
+
+#containerCards{
+    display: grid;
+    grid-template-columns: repeat(4, 300px);
+     grid-template-rows: repeat(4, 300px);
+     gap: 15px;
+     height: 100%;
+     background-color: rgba(179, 192, 59, 0.897);
+     padding: 20px;
+   
+}
+/* шаблон*/
+.divTemplate{
+
+ overflow-wrap: break-word; /* или word-wrap: break-word; */
+   border: 2px solid #4d4d4d;
+   border-radius: 10px;
+    width: 250px;
+    height: 200px;
+    background-color: var(--color-text-white);
+    border: 20px;
+    
+}
+
+.titleTemplate{
+   
+  font-family: var(--font-family-Roboto-Mono);
+   height: 15px;
+  text-align: center;
+    font-size: 18px;
+    color: var(--color-text-black);
+}
+
+.textTemplate{
+    font-family: var(--font-family-Roboto-Mono);
+    width: 200px;
+    height: 15px;
+  transform: translate(20px, 0px);
+    font-size: var(--font-size-text);
+    color: var(--color-text-black);
+}
+
+.imgTemplate{
+border: 2px solid #000;
+
+    position: relative;
+    left: 40px;
+    width: 150px;
+    height: 80px;
+
+    
+}
+
+.deleteButton{
+    font-family: var(--font-family-Roboto-Mono);
+    color: var(--color-text-black);
+    width: 70px;
+    height: 30px;
+    border-radius: 15px; 
+    font-size: var(--font-size-text);
+    border-color: #ffffff56;
+    background-color: var(--color-text-white);
+    transform: translate(-10px, 60px);
+    border: 2px solid #4d4d4d;
+   
+}
+.likeButton{
+    font-family: var(--font-family-Roboto-Mono);
+    color: var(--color-text-black);
+    width: 70px;
+    height: 30px;
+    border-radius: 15px; 
+    font-size: var(--font-size-text);
+    border-color: #ffffff56;
+    background-color:var(--color-text-white);
+   transform: translate(30px, 30px);
+   border: 2px solid #4d4d4d;
+}
+
+footer{
+   height: 20%;
+}
+.containerFooter{
+    display:flex;
+  justify-content: center; 
+     height: 100%;
+    background-color: #8b8b8bde;
+     
+}
+.footerTitle{
+    font-family: var(--font-family-Roboto-Mono);
+    height: 20%;
+    color: var(--color-text-black);
+    font-size: var(--font-size-text);
+    transform: translate(10px, 40px);
+}
+.footerLink{
+    font-family: var(--font-family-Roboto-Mono);
+ height: 20%;
+   font-size: var(--font-size-text);
+   transform: translate(-50px, 70px);
+    color: var(--color-text-black);
+}
+.footerLink:hover{
+     text-decoration: none;
+}
+/*темная тема*/
+.changeBackground{
+    background-color:var(--color-text-black);
+}
+
+.changeText{
+    color: var(--color-text-white);
+}
+
+.changeButton{
+    color: var(--color-text-white);
+    background-color: var(--color-text-black);
+}
+
+

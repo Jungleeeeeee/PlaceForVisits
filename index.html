@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles/index.css">
+</head>
+
+<body>
+<header>
+    <div class="containerHeader">
+        <form id="mainForm">
+    <input id="dataTitleCard" type="text">
+    <label for="dataTitleCard">Добавить карточке заголовок</label>
+    <input id="dataTextCard" type="text">
+    <label for="dataTextCard">Добавить карточке текст</label>
+    <input id="dataPictureCard" type="file"  accept=".jpg,.jpeg,.png">
+    <label for="dataPictureCard">Добавить карточке картинку</label>
+
+    <button class="addButton" type="submit">Добавить</button>
+    
+</form>
+<button class="deleteAllCards" id="deleteAllCards" >Удалить все</button>
+    </div>
+</header>
+<main>
+    
+        <div id="containerCards">
+      
+        </div>
+        
+
+</main>
+
+<footer>
+    <div class="containerFooter">
+    <h2 class="footerTitle">КОНТАКТЫ</h2>
+    <a class="footerLink" href="https://m.vk.com/feed">Мы в ВК</a>
+    </div>
+    
+</footer>
+
+   <template id="template">
+        <div class="divTemplate changeBackground">
+            <h2 class="titleTemplate changeText" id="titleTemplate"></h2>
+            <p class="textTemplate changeText" id="textTemplate"></p>
+            <img  class="imgTemplate" src="" alt="" >
+            <button class="deleteButton changeButton">удалить</button>
+            <button class="likeButton changeButton">Стиль</button>
+       </div>
+    </template>
+
+    <script src="./scripts/index.js"></script>
+</body>
+</html>
